@@ -7,6 +7,7 @@
       font_family           = "GoMono Nerd Font";
       window_padding_width  = 5;
       confirm_os_window_close = 0;
+      remember_window_size = false;
 
       color0  = "#2b2622"; # black
       color1  = "#f35044"; # red
