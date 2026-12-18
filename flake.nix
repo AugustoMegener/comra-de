@@ -25,7 +25,6 @@
         imports = [ inputs.walker.homeManagerModules.default ./config ];
         home.packages = [
           pkgs.quickshell
-          inputs.bolcshell.packages.${pkgs.stdenv.hostPlatform.system}.default
         ];
       };
 
