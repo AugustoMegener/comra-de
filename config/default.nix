@@ -1,4 +1,5 @@
-{ pkgs, inputs, ... }:
+inputs:
+{ pkgs, ... }:
 {
   imports = [
     ./hyprland

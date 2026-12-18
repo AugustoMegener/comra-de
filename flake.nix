@@ -22,7 +22,7 @@
       nixosModules.greeter = import ./config/greeter inputs;
 
       homeModules.default = { pkgs, ... }: {
-        imports = [ inputs.walker.homeManagerModules.default ./config ];
+        imports = [ inputs.walker.homeManagerModules.default (import ./config inputs) ];
         home.packages = [
           pkgs.quickshell
         ];
@@ -33,7 +33,7 @@
         home-manager.lib.homeManagerConfiguration {
           extraSpecialArgs = { inherit inputs; };
           modules = [
-            ./config
+            (import ./config inputs)
           ];
         }
       );
