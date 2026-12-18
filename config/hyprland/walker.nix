@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
-  service.elephant.enable = true;
+  services.elephant.enable = true;
 
   programs.walker = {
     enable = true;
