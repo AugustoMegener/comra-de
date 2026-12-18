@@ -14,7 +14,7 @@ let
       },
     })
 
-    ${builtins.readFile ../hyprland/hypr-dynamic-cursor/config.lua}
+    ${builtins.readFile ../hyprland/hypr-dynamic-cursors/config.lua}
 
     hl.on("hyprland.start", function()
       hl.exec_cmd("${pkgs.hyprland}/bin/hyprctl plugin load ${dynamicCursors}/lib/lib${dynamicCursors.pname}.so")
