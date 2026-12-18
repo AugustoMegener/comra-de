@@ -49,7 +49,7 @@ yazi-kitty = pkgs.stdenv.mkDerivation {
 };
 in
 {
-  programs.hyprland.portalPackage = pkgs.xdg-desktop-portal-hyprland;
+  wayland.windowManager.hyprland.portalPackage = pkgs.xdg-desktop-portal-hyprland;
 
   home.packages = [ yazi-kitty ];
 
