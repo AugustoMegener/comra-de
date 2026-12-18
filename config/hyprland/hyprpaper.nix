@@ -1,16 +1,16 @@
 { ... }:
 {
   services.hyprpaper = {
-    enable = true;
+    enable = false;
     settings = {
-      preload = [ "/home/kito/Pictures/Backgrounds/bg-1.png" ];
+      preload = [ "~/Pictures/Backgrounds/bg-1.png" ];
       wallpaper = [
         {
           monitor = "";
-         path = "/home/kito/Pictures/Backgrounds/bg-1.png";
+         path = "~/Pictures/Backgrounds/bg-1.png";
         }
       ];
-      splash = false;
+      splash = true;
     };
   };
 }

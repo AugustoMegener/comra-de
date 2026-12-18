@@ -1,10 +1,9 @@
-{ pkgs, ... }:
+{ pkgs, inputs, ... }:
 {
   imports = [
     ./hyprland
     ./xdg
     ./programs-styles
-    ./swaync
   ];
 
   gtk = {
@@ -24,4 +23,6 @@
   };
 
   qt.enable = true;
+
+  xdg.configFile."quickshell".source = inputs.bolcshell;
 }
