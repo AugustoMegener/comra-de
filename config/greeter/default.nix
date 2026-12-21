@@ -10,14 +10,16 @@ let
       misc = {
         disable_hyprland_logo = true,
         disable_splash_rendering = true,
-        background_color = rgba(ffffffff),
+        background_color = rgba(00000000),
       },
     })
 
+    --[[
     ${builtins.readFile ../hyprland/hypr-dynamic-cursors/config.lua}
+    ]]
 
     hl.on("hyprland.start", function()
-      hl.exec_cmd("${pkgs.hyprland}/bin/hyprctl plugin load ${dynamicCursors}/lib/lib${dynamicCursors.pname}.so")
+      -- hl.exec_cmd("${pkgs.hyprland}/bin/hyprctl plugin load ${dynamicCursors}/lib/lib${dynamicCursors.pname}.so")
       hl.exec_cmd("${pkgs.quickshell}/bin/quickshell --path ${inputs.bolcshell}/greetd.qml; ${pkgs.hyprland}/bin/hyprctl dispatch exit")
     end)
   '';

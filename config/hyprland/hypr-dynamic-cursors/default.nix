@@ -8,7 +8,7 @@
     '';
 
     extraLuaFiles."plugins.dynamic-cursors" = {
-      autoLoad = true;
+      autoLoad = false;
       content = ./config.lua;
     };
   };
