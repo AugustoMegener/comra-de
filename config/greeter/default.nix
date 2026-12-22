@@ -10,7 +10,7 @@ let
       misc = {
         disable_hyprland_logo = true,
         disable_splash_rendering = true,
-        background_color = rgba(00000000),
+        background_color = "rgba(00000000)",
       },
     })
 
@@ -34,7 +34,7 @@ in
     enable = true;
     settings.default_session = {
       user = "greeter";
-      command = "${pkgs.systemd}/bin/systemd-cat -t greeter ${pkgs.coreutils}/bin/env XDG_DATA_DIRS=${knyHyprcursor}/share HYPRCURSOR_THEME=kny-hyprcursor HYPRCURSOR_SIZE=30 XCURSOR_THEME=kny-hyprcursor XCURSOR_SIZE=30 ${pkgs.hyprland}/bin/Hyprland --config ${greeterConfig}";
+      command = "${pkgs.systemd}/bin/systemd-cat -t greeter ${pkgs.coreutils}/bin/env XDG_DATA_DIRS=${knyHyprcursor}/share HYPRCURSOR_THEME=kny-hyprcursor HYPRCURSOR_SIZE=30 XCURSOR_THEME=kny-hyprcursor XCURSOR_SIZE=30 ${pkgs.hyprland}/bin/start-hyprland --path ${pkgs.hyprland}/bin/Hyprland -- --config ${greeterConfig}";
     };
   };
 }
