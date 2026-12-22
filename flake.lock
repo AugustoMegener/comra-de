@@ -3,11 +3,11 @@
     "bolcshell": {
       "flake": false,
       "locked": {
-        "lastModified": 1797623008,
-        "narHash": "sha256-GqBV++0tQnHVz7wnUe2QEATJ1LLzGzPk+XhNk/jxcmc=",
+        "lastModified": 1797982676,
+        "narHash": "sha256-5I88E5kStMfP1jaOxYe3xWIWxm5IZ1P6MsnvVbYBH2E=",
         "owner": "AugustoMegener",
         "repo": "bolcshell",
-        "rev": "9f2d0ed62af619d5bc4d8629c3a10f7d7d05f73c",
+        "rev": "a8a799ad65af3b7116bb4e1f3a91b0df0bba885a",
         "type": "github"
       },
       "original": {
