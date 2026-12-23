@@ -14,10 +14,11 @@ let
       },
     })
 
+    hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1 })
+
     ${builtins.readFile ../hyprland/hypr-dynamic-cursors/config.lua}
 
     hl.on("hyprland.start", function()
-      hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1 })
       hl.exec_cmd("${pkgs.hyprland}/bin/hyprctl plugin load ${dynamicCursors}/lib/lib${dynamicCursors.pname}.so")
       hl.exec_cmd("${pkgs.quickshell}/bin/quickshell --path ${inputs.bolcshell}/greetd.qml; ${pkgs.hyprland}/bin/hyprctl dispatch exit")
     end)
