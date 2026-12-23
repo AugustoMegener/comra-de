@@ -18,7 +18,7 @@ hl.config({
 
     shadow = {
       enabled = false,
-      render_power = 3,
+      render_power = 1,
     },
 
     blur = {
@@ -54,22 +54,22 @@ if hl.get_config("plugin.shadows_plus_plus.add_shadows") ~= nil then
       shadows_plus_plus = {
         add_shadows = 3,
         shadow_1 = {
-          offset = { 0, 1.8 },
-          blur_radius = 7,
-          spread_radius = 4,
-          color = "rgba(00000045)",
+          offset = { 0, 1 },
+          blur_radius = 1,
+          spread_radius = 0,
+          color = "rgba(0000003a)",
         },
         shadow_2 = {
-          offset = { 0, 6.3 },
-          blur_radius = 25,
-          spread_radius = 15,
-          color = "rgba(00000050)",
+          offset = { 0, 3.4 },
+          blur_radius = 3,
+          spread_radius = 0,
+          color = "rgba(0000003e)",
         },
         shadow_3 = {
-          offset = { 0, 30 },
-          blur_radius = 89,
-          spread_radius = 53,
-          color = "rgba(00000066)",
+          offset = { 0, 15 },
+          blur_radius = 15,
+          spread_radius = 0,
+          color = "rgba(00000045)",
         },
       },
     },
@@ -111,3 +111,4 @@ hl.config({
     enabled = false,
   },
 })
+
