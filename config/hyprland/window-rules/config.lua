@@ -22,3 +22,9 @@ hl.layer_rule({
     match = { namespace = "quickshell" },
     no_anim = true,
 })
+
+
+hl.window_rule({
+  match = { float = false },
+  no_shadow = true,
+})

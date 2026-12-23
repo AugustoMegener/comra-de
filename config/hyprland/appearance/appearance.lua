@@ -18,9 +18,7 @@ hl.config({
 
     shadow = {
       enabled = false,
-      range = 4,
-      render_power = 3,
-      color = "rgba(1a1a1aee)",
+      render_power = 1,
     },
 
     blur = {
@@ -49,6 +47,34 @@ hl.config({
     disable_time = false,
   },
 })
+
+if hl.get_config("plugin.shadows_plus_plus.add_shadows") ~= nil then
+  hl.config({
+    plugin = {
+      shadows_plus_plus = {
+        add_shadows = 3,
+        shadow_1 = {
+          offset = { 0, 1 },
+          blur_radius = 1,
+          spread_radius = 0,
+          color = "rgba(0000003a)",
+        },
+        shadow_2 = {
+          offset = { 0, 3.4 },
+          blur_radius = 3,
+          spread_radius = 0,
+          color = "rgba(0000003e)",
+        },
+        shadow_3 = {
+          offset = { 0, 15 },
+          blur_radius = 15,
+          spread_radius = 0,
+          color = "rgba(00000045)",
+        },
+      },
+    },
+  })
+end
 
 hl.curve("easeOutQuint",   { type = "bezier", points = { {0.23, 1},    {0.32, 1}    } })
 hl.curve("easeInOutCubic", { type = "bezier", points = { {0.65, 0.05}, {0.36, 1}    } })
