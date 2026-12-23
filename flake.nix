@@ -6,6 +6,10 @@
       url = "github:AugustoMegener/bolcshell";
       flake = false;
     };
+    shadows-plus-plus = {
+      url = "github:ttoino/shadows-plus-plus/28cb817958f72362e2c718b2481ec70f67abd4ab";
+      flake = false;
+    };
     walker = {
       url = "github:abenz1267/walker";
     };

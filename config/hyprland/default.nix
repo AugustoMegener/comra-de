@@ -1,3 +1,4 @@
+inputs:
 { pkgs, ... }:
 {
   imports = [
@@ -5,7 +6,7 @@
     ./window-rules
     ./hypr-dynamic-cursors
     ./environment
-    ./appearance
+    (import ./appearance inputs)
     ./hypridle.nix
     ./hyprlock.nix
     ./hyprpaper.nix

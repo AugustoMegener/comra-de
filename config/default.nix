@@ -2,7 +2,7 @@ inputs:
 { pkgs, ... }:
 {
   imports = [
-    ./hyprland
+    (import ./hyprland inputs)
     ./xdg
     ./programs-styles
   ];

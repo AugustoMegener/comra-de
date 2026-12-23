@@ -110,7 +110,25 @@
         "bolcshell": "bolcshell",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs_2",
+        "shadows-plus-plus": "shadows-plus-plus",
         "walker": "walker"
+      }
+    },
+    "shadows-plus-plus": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795367330,
+        "narHash": "sha256-JtBh78uvM8d96EtK+E9cHmS0VMsG6fETUfV6aXEzwpo=",
+        "owner": "ttoino",
+        "repo": "shadows-plus-plus",
+        "rev": "28cb817958f72362e2c718b2481ec70f67abd4ab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ttoino",
+        "repo": "shadows-plus-plus",
+        "rev": "28cb817958f72362e2c718b2481ec70f67abd4ab",
+        "type": "github"
       }
     },
     "systems": {
