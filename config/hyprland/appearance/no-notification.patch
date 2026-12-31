@@ -1,0 +1,14 @@
+diff --git a/main.cpp b/main.cpp
+index 80281c9..9d1ab75 100644
+--- a/main.cpp
++++ b/main.cpp
+@@ -103,9 +103,6 @@ APICALL EXPORT PLUGIN_DESCRIPTION_INFO PLUGIN_INIT(HANDLE handle) {
+                                      makeShared<CBoxShadowsDecoration>(w));
+   }
+ 
+-  HyprlandAPI::addNotification(PHANDLE,
+-                               "[shadows-plus-plus] Initialized successfully!",
+-                               CHyprColor{0.2, 1.0, 0.2, 1.0}, 5000);
+ 
+   return {"shadows-plus-plus", "A plugin to add CSS's box shadows to windows.",
+           "toino", "1.0"};
